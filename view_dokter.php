@@ -52,17 +52,17 @@ require("backend/controller.php");
                         <tbody>
                             <?php
                             $counter = 0;
-                            $allmembers = getAllDoctors();
-                            foreach ($allmembers as $index => $member) {
+                            $alldokters = getAllDoctors();
+                            foreach ($alldokters as $index => $dokter) {
                                 $counter++;
                                 ?>
 
                                 <tr>
                                     <th scope="row"><?= $counter ?></th>
-                                    <td><?= $member->name ?></td>
-                                    <td><?= $member->phone ?></td>
-                                    <td><?= $member->email ?></td>
-                                    <td><?= $member->note ?></td>
+                                    <td><?= $dokter->name ?></td>
+                                    <td><?= $dokter->phone ?></td>
+                                    <td><?= $dokter->email ?></td>
+                                    <td><?= $dokter->note ?></td>
                                     <td>
                                         <a href="backend/dokter/view_updateDokter.php?updateID=<?= $index ?>">
                                             <button class="btn btn-warning">Update</button>
